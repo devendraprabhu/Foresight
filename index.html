@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+</style>
+</head>
+<body>
+    <div id="container">
+        <nav id="navigation">
+            <h1 id="title">Foresight</h1>
+            <div id="user">
+                <img src="download.jpeg" alt="">
+                
+            </div>
+
+        </nav>
+    </div>
+    <div id="main-content">
+        <div id="sidenavigation">
+            <h1 id="test">Traveller</h1>
+            <div id="profile">
+                <img src="gpp_maybe_24dp_EA3323_FILL0_wght400_GRAD0_opsz24.png" alt="" id="imgcat">
+                <div class="profile-text">
+                    <h6 id="user">danger-zone</h6>
+                    <h6 id="Location">Location : <span id="cord">12.971599, 77.594566.</span></h6>
+                    <div id="buttons">
+                        <button><img src="send_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24 (1).png" alt="" id="alert"> Dispatch</button>
+                        <button><img src="download.png" alt="" id="alert"> Details</button>
+                    </div>
+                </div>
+                
+            </div>
+            <div id="profile">
+                <img src="brightness_alert_24dp_FFFF55_FILL0_wght400_GRAD0_opsz24.png" alt="" id="imgcat">
+                <div class="profile-text">
+                    <h6 id="user">Unauthorized Access</h6>
+                    <h6 id="Location">Location : <span id="cord">12.971599, 77.594566.</span></h6>
+                    <div id="buttons">
+                        <button><img src="send_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24 (1).png" alt="" id="alert"> Dispatch</button>
+                        <button><img src="download.png" alt="" id="alert"> Details</button>
+                    </div>
+                </div>
+                
+            </div>
+            <div id="profile">
+                <img src="medical_services_24dp_EA3323_FILL0_wght400_GRAD0_opsz24.png" alt="" id="imgcat">
+                <div class="profile-text">
+                    <h6 id="user">Medical Emergency</h6>
+                    <h6 id="Location">Location : <span id="cord">12.971599, 77.594566.</span></h6>
+                    <div id="buttons">
+                        <button><img src="send_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24 (1).png" alt="" id="alert"> Dispatch</button>
+                        <button><img src="download.png" alt="" id="alert"> Details</button>
+                    </div>
+                </div>
+                
+            </div>
+             <div id="profile">
+                <img src="question_mark_24dp_5985E1_FILL0_wght400_GRAD0_opsz24.png" alt="" id="imgcat">
+                <div class="profile-text">
+                    <h6 id="user">Lost and Found</h6>
+                    <h6 id="Location">Location : <span id="cord">12.971599, 77.594566.</span></h6>
+                    <div id="buttons">
+                        <button><img src="send_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24 (1).png" alt="" id="alert"> Dispatch</button>
+                        <button><img src="download.png" alt="" id="alert"> Details</button>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+        <div id="map" style="height:70vh; width:100%; border-radius:30px;">
+            <!-- The map will be rendered here by the Google Maps JavaScript API -->
+
+        </div>
+        <div id="right">
+            <h1 id="test">Traveller Profile</h1>
+            <h6 class="text">Selected Location : </h6>
+            <hr style="color: white; width: 100%;">
+            <div id="details">        
+            <h6 class="text">Details</h6>
+            <p>Name : Albert</p>
+            <p>Nationality: Indian</p>
+            <p>Trip: Hills</p>
+            </p>
+            </div>
+            <div id="Emergency">
+                <h6>Emergency Contact</h6>
+                <p>Contact2: +91 99449955</p>
+                <p>Contact2: +91 99449955</p>
+            </div>
+            <div id="Alert">
+                <h2>Alert History</h2>
+                <p>Distress alert: 20-09-2024 14:00</p>
+                <p>Minor alert: 20-09-2024 14:00</p>
+
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script>
+        // Add error handler for Google Maps loading
+        function gm_authFailure() {
+            document.getElementById('map').innerHTML = '<div style="text-align: center; padding: 20px; color: white;">Error loading Google Maps. Please check your API key.</div>';
+        }
+    </script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCfcunGt5GcxA03dMNPUCUKquULxEy7AEE&callback=initMap" async defer></script>
+</body>
+</html>

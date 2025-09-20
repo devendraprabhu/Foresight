@@ -1,0 +1,208 @@
+/* ==== GLOBAL ==== */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #0f172a;        /* deep slate */
+    color: #f1f5f9;            /* soft white */
+}
+
+/* Navigation Bar */
+#navigation {
+    background: #1e3a8a;
+    padding: 16px 28px;
+    border-radius: 16px;
+    margin: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+#title {
+    color: #f8fafc;
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin: 0;
+}
+#user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+#user img {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #3b82f6;
+}
+
+/* Main Layout */
+#main-content {
+    display: flex;
+    gap: 22px;
+    padding: 0 22px 22px;
+}
+
+/* Side Navigation */
+#sidenavigation {
+    width: 280px;
+    background: #1e293b;
+    height: 74vh;
+    border-radius: 18px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+}
+#test {
+    color: #f1f5f9;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0 0 10px;
+}
+
+/* Profile Cards */
+#profile {
+    background: #273549;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 14px;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+#profile:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+#imgcat {
+    height: 36px;
+    width: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.profile-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+#user {
+    color: #f1f5f9;
+    font-size: 1rem;
+    font-weight: 600;
+}
+#Location, #cord {
+    color: #94a3b8;
+    font-size: 0.85rem;
+}
+#cord:hover {
+    color: #f1f5f9;
+}
+
+/* Buttons inside profile */
+#buttons {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    margin-top: 10px;
+}
+#buttons button {
+    background: #3b82f6;
+    padding: 6px 12px;
+    font-weight: 600;
+    color: white;
+    font-size: 0.8rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: background 0.25s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+}
+#buttons button:hover {
+    background: #2563eb;
+}
+#buttons button:last-child {
+    background: transparent;
+    border: 1px solid #475569;
+    color: #94a3b8;
+}
+#buttons button:last-child:hover {
+    background: #475569;
+    color: #f1f5f9;
+}
+
+/* Generic big buttons outside #buttons */
+button:not(#buttons button) {
+    background: #ef4444;
+    padding: 0.6em 1.3em;
+    font-weight: 600;
+    color: #fff;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.25s ease;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+}
+button:not(#buttons button):hover {
+    background: #dc2626;
+}
+
+/* Map */
+#map {
+    flex: 1;
+    min-width: 420px;
+    height: 74vh !important;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #1e293b;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.28);
+}
+
+/* Right Panel (Traveller Profile – slightly bigger) */
+#right {
+    background: #1e3a8a;
+    width: 320px;          /* gentle increase */
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    height: 74vh;
+    border-radius: 20px;
+    color: #f1f5f9;
+    box-shadow: 0 5px 14px rgba(0,0,0,0.3); /* soft pop */
+}
+#Alert h2 {
+    margin-top: 14px;
+    font-size: 1.25rem;
+    border-bottom: 1px solid #3b82f6;
+    padding-bottom: 4px;
+}
+
+/* Typography tweaks */
+h6 {
+    color: #f1f5f9;
+    font-size: 1rem;
+    margin: 6px 0;
+}
+p {
+    color: #d1d5db;
+    font-size: 0.9rem;
+    margin: 4px 0;
+}
+
+/* Icons */
+#alert {
+    height: 16px;
+    width: 16px;
+    filter: brightness(0) invert(1);
+}
