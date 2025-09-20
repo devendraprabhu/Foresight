@@ -41,6 +41,96 @@ body {
     display: flex;
     gap: 22px;
     padding: 0 22px 22px;
+    flex-wrap: wrap;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+    #main-content {
+        gap: 15px;
+    }
+    #map {
+        min-width: 380px;
+    }
+    #right {
+        width: 280px;
+        padding: 20px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    #main-content {
+        justify-content: center;
+    }
+    #sidenavigation {
+        width: 100%;
+        height: auto;
+        max-height: 50vh;
+        overflow-y: auto;
+    }
+    #map {
+        width: 100%;
+        min-width: unset;
+    }
+    #right {
+        width: 100%;
+        height: auto;
+        max-height: 50vh;
+        overflow-y: auto;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #navigation {
+        margin: 10px;
+        padding: 12px 20px;
+    }
+    #title {
+        font-size: 1.4rem;
+    }
+    #user img {
+        width: 40px;
+        height: 40px;
+    }
+    #main-content {
+        padding: 0 10px 10px;
+    }
+    #profile {
+        padding: 10px;
+    }
+    #buttons {
+        flex-direction: column;
+    }
+    #buttons button {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #navigation {
+        margin: 5px;
+        padding: 10px 15px;
+        border-radius: 12px;
+    }
+    #title {
+        font-size: 1.2rem;
+    }
+    #main-content {
+        padding: 0 5px 5px;
+        gap: 10px;
+    }
+    .profile-text {
+        width: 100%;
+    }
+    #Location {
+        font-size: 0.75rem;
+    }
+    h6 {
+        font-size: 0.9rem;
+    }
+    p {
+        font-size: 0.8rem;
+    }
 }
 
 /* Side Navigation */
